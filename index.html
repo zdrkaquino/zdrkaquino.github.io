@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Zedrik Aquino</title>
+<meta name="claude:search" content="A one-page personal portfolio with skills, projects, café work, education and contact details. Visitors read it and get in touch by email. It has a yellow poster-style opening with an illustrated iced coffee beside a laptop. Also called a personal website or online resume.">
+<meta name="description" content="Computer studies student, video editor and barista in San Pablo City, Laguna.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#21100d);--ink:light-dark(#2b1511,#fff3dc);--soft:light-dark(#6b4a42,#d9bfae);--line:light-dark(#e4d5cf,#4d3029);--blue:light-dark(#2446d8,#a9b9ff);--sun:#ffc928;--bean:#2b1511}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,52px);font-weight:800}
+h2{font-size:clamp(32px,4vw,42px);margin-bottom:28px}
+h3{font-size:23px;line-height:1.2}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #2446d8;outline-offset:3px;border-radius:4px}
+.band{padding:clamp(44px,6vw,80px) max(5vw,16px)}
+.in{max-width:1160px;margin:auto}
+.sun{background:var(--sun);color:var(--bean)}
+.hero{padding-top:0;padding-bottom:0;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;padding-top:12px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.top p{font-size:19px;margin:18px 0 26px}
+.top svg{display:block;width:100%;height:auto;align-self:end;overflow:visible}
+.top>div{padding-bottom:100px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;background:#2446d8;color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#1932a4}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+.skills div{border-top:2px solid var(--line);padding-top:16px}
+.skills p,.soft{color:var(--soft)}
+.skills p{margin-top:6px}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;align-items:center}
+.proj + .proj{margin-top:56px}
+.proj p{margin-top:12px}
+pre{margin:0;overflow-x:auto;padding:26px;border-radius:14px;background:var(--bean);color:#fff3dc;font:15px/1.6 Consolas,ui-monospace,monospace}
+.brown{background:var(--bean);color:#fff3dc}
+.brown pre{background:#140807}
+.art{display:block;width:100%;height:auto;border-radius:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px}
+.two article + article{margin-top:24px}
+.two h2{font-size:32px}
+.contact a.mail{font:800 clamp(23px,5vw,48px)/1.15 Gabarito,Figtree,sans-serif;overflow-wrap:anywhere}
+.contact p{margin-bottom:20px;font-size:19px}
+.contact .place{margin:24px 0 0;font-size:17px}
+@media(max-width:680px){.top,.skills,.proj,.two{grid-template-columns:minmax(0,1fr)}.top{gap:20px;padding-top:20px}.top>div{padding-bottom:0}nav{gap:0 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band sun hero"><div class="in">
+  <nav aria-label="Page sections"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <div class="top">
+    <div>
+      <h1>John Zedrik Aquino</h1>
+      <p>I'm a computer studies student in San Pablo City, Laguna. I write Java, service PCs and edit short videos, and I've worked over a year as a café barista.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <svg viewBox="0 0 620 520" role="img" aria-label="Illustration of an iced coffee beside a laptop on a café table">
+      <defs>
+        <linearGradient id="cof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2ab7c"/><stop offset=".45" stop-color="#8d4a2b"/><stop offset="1" stop-color="#3f1c12"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a5cf0"/><stop offset="1" stop-color="#1b36b4"/></linearGradient>
+        <clipPath id="gl"><path d="M402 178H574L552 452Q550 466 536 466H440Q426 466 424 452Z"/></clipPath>
+      </defs>
+      <circle cx="350" cy="235" r="225" fill="#ffe07a"/>
+      <path d="M-2000 440H2600V524H-2000Z" fill="#2b1511"/>
+      <path d="M-2000 440H2600V450H-2000Z" fill="#6a3829"/>
+      <path d="M20 466H420L390 484H50Z" fill="#160907"/>
+      <rect x="52" y="172" width="328" height="226" rx="16" fill="#43251e"/>
+      <rect x="66" y="186" width="300" height="196" rx="5" fill="url(#scr)"/>
+      <path d="M66 186H240L130 382H66Z" fill="#fff" opacity=".09"/>
+      <rect x="88" y="208" width="152" height="102" rx="7" fill="#fff3dc"/>
+      <path d="M150 236L190 259L150 282Z" fill="#2446d8"/>
+      <g fill="#fff3dc"><rect x="258" y="212" width="86" height="9" rx="4"/><rect x="258" y="234" width="62" height="9" rx="4" opacity=".7"/><rect x="258" y="256" width="76" height="9" rx="4" opacity=".7"/><rect x="258" y="278" width="48" height="9" rx="4" opacity=".7"/></g>
+      <rect x="88" y="328" width="92" height="30" rx="5" fill="#ffc928"/><rect x="185" y="328" width="60" height="30" rx="5" fill="#ff8f70"/><rect x="250" y="328" width="94" height="30" rx="5" fill="#a9b9ff"/>
+      <path d="M212 320V366" stroke="#fff" stroke-width="4"/>
+      <path d="M52 398H380L416 446Q418 458 404 458H28Q14 458 16 446Z" fill="#7a5145"/>
+      <path d="M76 408H356L374 432H58Z" fill="#43251e"/>
+      <path d="M16 446H416Q418 458 404 458H28Q14 458 16 446Z" fill="#543229"/>
+      <ellipse cx="502" cy="472" rx="104" ry="11" fill="#160907"/>
+      <path d="M500 420L544 60" stroke="#2446d8" stroke-width="15" stroke-linecap="round"/>
+      <path d="M496 420L540 60" stroke="#6d88ff" stroke-width="4" stroke-linecap="round"/>
+      <g clip-path="url(#gl)">
+        <rect x="400" y="178" width="176" height="290" fill="#fff3dc" opacity=".55"/>
+        <rect x="400" y="214" width="176" height="254" fill="url(#cof)"/>
+        <path d="M400 214H576V256Q550 292 526 262T474 278T428 266T400 280Z" fill="#fff3dc" opacity=".85"/>
+        <g fill="#fff" opacity=".5"><rect x="424" y="200" width="54" height="54" rx="9" transform="rotate(-13 451 227)"/><rect x="494" y="208" width="54" height="54" rx="9" transform="rotate(16 521 235)"/><rect x="452" y="272" width="52" height="52" rx="9" transform="rotate(8 478 298)" opacity=".6"/></g>
+        <path d="M540 178H576V468H518Z" fill="#160907" opacity=".22"/>
+        <path d="M416 190H430L446 448H434Z" fill="#fff" opacity=".55"/>
+      </g>
+      <path d="M402 178H574L552 452Q550 466 536 466H440Q426 466 424 452Z" fill="none" stroke="#fff8e8" stroke-width="5"/>
+    </svg>
+  </div>
+</div></header>
+
+<main>
+<section class="band" id="skills"><div class="in">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Computer systems servicing</h3><p>PC assembly, OS and software installation, network cabling and configuration, server setup, maintenance and troubleshooting</p></div>
+    <div><h3>Java programming</h3><p>Object-oriented console programs, built in Eclipse</p></div>
+    <div><h3>Video editing</h3><p>CapCut, short vertical videos and reels, animated stories</p></div>
+    <div><h3>Graphic design</h3><p>Social media graphics and page covers</p></div>
+    <div><h3>Coffee and customer service</h3><p>Cold brew and espresso-based drinks, order taking, cash handling, food safety</p></div>
+    <div><h3>AI tools</h3><p>Used for creative work, research and everyday tasks</p></div>
+  </div>
+</div></section>
+
+<section class="band brown" id="projects"><div class="in">
+  <h2>Projects</h2>
+  <div class="proj">
+    <div>
+      <h3>Student Enrollment System</h3>
+      <p>A Java console program for managing students, subjects and enrollments. Administrators add, update and delete records. Students enroll in subjects, drop them and view their list.</p>
+      <p>It blocks duplicate enrollments, checks every input, and cancels related enrollments when a student or subject is deleted.</p>
+    </div>
+<pre tabindex="0" aria-label="The program's student menu">===== STUDENT MENU =====
+1. Enroll in a subject
+2. Drop a subject
+3. View enrolled subjects
+0. Back
+Choose: 1</pre>
+  </div>
+  <div class="proj">
+    <div>
+      <h3>ZenAnimations</h3>
+      <p>Animated stories made as short vertical videos and reels, edited in CapCut.</p>
+    </div>
+    <svg class="art" viewBox="0 0 520 230" role="img" aria-label="Illustration of three vertical video frames showing a sunrise, a town and a night sky">
+      <rect width="520" height="230" fill="#2446d8"/>
+      <g transform="translate(62 25)"><rect width="112" height="180" rx="10" fill="#ff8f70"/><circle cx="56" cy="104" r="32" fill="#ffc928"/><path d="M0 122Q34 88 66 118T112 108V170Q112 180 102 180H10Q0 180 0 170Z" fill="#7b2f3b"/></g>
+      <g transform="translate(204 25)"><rect width="112" height="180" rx="10" fill="#a9b9ff"/><path d="M12 180V96L36 74L60 96V180Z" fill="#fff3dc"/><path d="M6 98L36 68L66 98Z" fill="#7b2f3b"/><path d="M60 180V60H100V180Z" fill="#ffc928"/><path d="M84 60H100V180H84Z" fill="#dc9d12"/><rect x="28" y="142" width="17" height="38" fill="#2b1511"/><path d="M68 76H78V90H68ZM68 104H78V118H68ZM68 132H78V146H68Z" fill="#2b1511"/></g>
+      <g transform="translate(346 25)"><rect width="112" height="180" rx="10" fill="#1a1140"/><circle cx="70" cy="48" r="22" fill="#fff3dc"/><circle cx="80" cy="42" r="19" fill="#1a1140"/><g fill="#fff3dc"><circle cx="22" cy="32" r="2.5"/><circle cx="34" cy="78" r="2"/><circle cx="94" cy="92" r="2.5"/></g><path d="M0 144Q40 108 74 136T112 130V170Q112 180 102 180H10Q0 180 0 170Z" fill="#4a3a96"/></g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="in two">
+  <div>
+    <h2>Experience</h2>
+    <article><h3>Barista / Service Crew</h3><p>Axlrose, Sampaloc Lake, San Pablo City</p><p class="soft">April 2025 – May 2025</p></article>
+    <article><h3>Barista</h3><p>Ruthweiler Coffee</p><p class="soft">March 2024 – April 2025</p></article>
+  </div>
+  <div>
+    <h2>Education</h2>
+    <article><h3>Laguna State Polytechnic University</h3><p>College of Computer Studies</p><p class="soft">Currently enrolled</p></article>
+    <article><h3>Lyceum de San Pablo</h3><p>Senior High School, Information and Communication Technology</p><p class="soft">S.Y. 2023 – 2025</p></article>
+  </div>
+</div></section>
+</main>
+
+<footer class="band sun contact" id="contact"><div class="in">
+  <h2>Contact</h2>
+  <p>For work, projects or questions, send me an email.</p>
+  <a class="mail" href="mailto:zedrikaquino8@gmail.com">zedrikaquino8@gmail.com</a>
+  <p class="place">San Pablo City, Laguna, Philippines</p>
+</div></footer>
+</body>
+</html>
