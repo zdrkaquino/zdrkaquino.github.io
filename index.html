@@ -76,6 +76,8 @@ pre{margin:0;overflow-x:auto;padding:26px;border-radius:14px;background:#fff;col
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 56px}
 .about p+p{margin-top:16px}
 .big{font:700 clamp(22px,2.6vw,29px)/1.25 Gabarito,Figtree,sans-serif}
+.copy{min-width:168px;min-height:48px;margin-bottom:22px;padding:0 24px;border:2px solid #fff;border-radius:24px;background:#fff;color:#111;font-weight:600}
+.copy:hover{background:#d9d9d9;border-color:#d9d9d9}
 .contact a.mail{display:inline-block;margin:18px 0;font:800 clamp(23px,5vw,48px)/1.15 Gabarito,Figtree,sans-serif;overflow-wrap:anywhere}
 
 dialog{width:min(100vw,480px);max-width:none;max-height:100dvh;padding:12px 16px 16px;border:0;border-radius:18px;background:var(--deep);color:#fff}
@@ -159,7 +161,8 @@ Choose: 1</pre>
 
 <footer class="band deep contact" id="contact"><div class="in">
   <h2>Have a project in mind?</h2>
-  <a class="mail" href="mailto:zedrikaquino8@gmail.com">zedrikaquino8@gmail.com</a>
+  <a class="mail" id="mail" href="mailto:zedrikaquino8@gmail.com">zedrikaquino8@gmail.com</a>
+  <div><button class="copy" id="copy" type="button" aria-live="polite">Copy my email</button></div>
   <p>San Pablo City, Laguna, Philippines</p>
 </div></footer>
 
@@ -207,6 +210,20 @@ const $=id=>document.getElementById(id), all=sets.flatMap(s=>s.items);
 const at=f=>all.findIndex(v=>v[0]===f);
 $('sets').innerHTML=sets.map(s=>`<div class="set"><h3>${s.title}</h3><p class="soft">${s.about}</p><div class="grid">${s.items.map(([f,t,l,d])=>`<button class="card" type="button" data-i="${at(f)}"><span class="pic"><img src="posters/${f}.jpg" alt="" loading="lazy" width="480" height="853"><span class="len"><svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0L10 6L0 12Z" fill="#fff"/></svg>${l}</span></span><b>${t}</b><small>${d}</small></button>`).join('')}</div></div>`).join('');
 $('fan').innerHTML=['the-cave','tallest-house','doomsday-friday'].map(f=>`<button type="button" data-i="${at(f)}" aria-label="Play ${all[at(f)][1]}"><img src="posters/${f}.jpg" alt=""></button>`).join('');
+let wait;
+$('copy').onclick=async()=>{
+  const b=$('copy'), mail=$('mail');
+  let ok=true;
+  try{await navigator.clipboard.writeText(mail.textContent)}
+  catch{
+    const s=getSelection(), g=document.createRange();
+    g.selectNodeContents(mail); s.removeAllRanges(); s.addRange(g);
+    ok=document.execCommand('copy');
+    if(ok)s.removeAllRanges();
+  }
+  b.textContent=ok?'Email copied':'Press Ctrl+C to copy';
+  clearTimeout(wait); wait=setTimeout(()=>b.textContent='Copy my email',2500);
+};
 const box=$('player'), vid=$('vid');
 let now=0;
 const play=i=>{
